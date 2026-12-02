@@ -16,7 +16,10 @@
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "assets/*",
+    "scripts/check-answers.mjs",
+    "LICENSE"
   ],
   "dsh": {
     "bundle": {
