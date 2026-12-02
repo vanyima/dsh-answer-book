@@ -1,0 +1,6 @@
+# The plugin has no host-side behaviour; the row exists so the package is part of
+# the Loader tree, which is what makes dsh-client-modules serve its client half
+# to the browser.
+- insert:
+    - id: dsh-answer-book
+      name: '@local/dsh-answer-book'

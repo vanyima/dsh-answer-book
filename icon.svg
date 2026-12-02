@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="答案之书">
+  <rect width="96" height="96" rx="18" fill="#fdfcff"/>
+  <rect x="13.5" y="13.5" width="69" height="69" rx="11" fill="none" stroke="#1d1a4a" stroke-width="3"/>
+  <path d="M30 23.5h31a6 6 0 0 1 6 6v42.5H36.5A6.5 6.5 0 0 0 30 78.5V23.5Z" fill="#2a2444" stroke="#1d1a4a" stroke-width="2.6"/>
+  <path d="M36.5 66.5h24.5" fill="none" stroke="#fdfcff" stroke-width="2.2" opacity=".6" stroke-linecap="round"/>
+  <path d="M42 35.5h15M42 43.5h10" stroke="#fdfcff" stroke-width="2.6" stroke-linecap="round"/>
+  <g transform="rotate(-8 65 60)">
+    <rect x="56.5" y="51.5" width="17" height="17" rx="3.5" fill="none" stroke="#ff5fa8" stroke-width="2.4"/>
+    <path d="M61 58h8M61 63h5" stroke="#ff5fa8" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+</svg>

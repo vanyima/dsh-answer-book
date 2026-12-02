@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Book of Answers",
+    "description": "A small draggable book in the corner of the web client. Opening it dims the frame and spreads a hardback: the left page stays blank, the right page carries one short answer in the voice of a character or genre. Every page turn draws a different manga sound effect and impact beat."
+  }
+}
